@@ -1,0 +1,3743 @@
+{
+    "schema_version": 1,
+    "gruppen": [
+        {
+            "id": 1,
+            "name": "Notebooks",
+            "datei": "notebooks.csv",
+            "felder": [
+                "seriennummer",
+                "ram",
+                "prozessor"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010001",
+                    "ram": "16 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "seriennummer": "00010002",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "seriennummer": "00010003",
+                    "ram": "16 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010004",
+                    "ram": "32 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "seriennummer": "00010005",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "seriennummer": "00010006",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "seriennummer": "00010007",
+                    "ram": "64 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010008",
+                    "ram": "16 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010009",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010010",
+                    "ram": "64 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010011",
+                    "ram": "32 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010012",
+                    "ram": "16 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010013",
+                    "ram": "32 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "seriennummer": "00010014",
+                    "ram": "64 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "seriennummer": "00010015",
+                    "ram": "32 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Süd Keller",
+                    "seriennummer": "00010016",
+                    "ram": "64 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "seriennummer": "00010017",
+                    "ram": "16 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010018",
+                    "ram": "16 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010019",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010020",
+                    "ram": "32 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "seriennummer": "00010021",
+                    "ram": "64 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010022",
+                    "ram": "64 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "seriennummer": "00010023",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010024",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010025",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "ThinkPad T14 Gen 4",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010026",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010027",
+                    "ram": "64 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010028",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "seriennummer": "00010029",
+                    "ram": "16 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010030",
+                    "ram": "64 GB",
+                    "prozessor": "AMD Ryzen 7"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "seriennummer": "00010031",
+                    "ram": "16 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "seriennummer": "00010032",
+                    "ram": "64 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "MacBook Pro 16 M3",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "seriennummer": "00010033",
+                    "ram": "16 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 101",
+                    "seriennummer": "00010034",
+                    "ram": "32 GB",
+                    "prozessor": "Intel i7"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Dell Latitude 5540",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "seriennummer": "00010035",
+                    "ram": "16 GB",
+                    "prozessor": "Apple M3"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "HP EliteBook 840 G10",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Süd Keller",
+                    "seriennummer": "00010036",
+                    "ram": "32 GB",
+                    "prozessor": "Apple M3"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Monitore",
+            "datei": "monitore.csv",
+            "felder": [
+                "aufloesung",
+                "diagonale",
+                "panel"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "27 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "49 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 101",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "49 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "49 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "24 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "EIZO FlexScan EV2480",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "49 Zoll",
+                    "panel": "IPS"
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "Samsung Odyssey G9 49\"",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 42,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 43,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "1920x1080",
+                    "diagonale": "27 Zoll",
+                    "panel": "VA"
+                },
+                {
+                    "id": 44,
+                    "bezeichnung": "LG UltraGear 27GP850",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "2560x1440",
+                    "diagonale": "24 Zoll",
+                    "panel": "OLED"
+                },
+                {
+                    "id": 45,
+                    "bezeichnung": "Dell UltraSharp U2723QE",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "3840x2160",
+                    "diagonale": "24 Zoll",
+                    "panel": "IPS"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Beamer",
+            "datei": "beamer.csv",
+            "felder": [
+                "aufloesung",
+                "anschluss",
+                "lichtleistung"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 4,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "3000 lm"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "BenQ TK700STi",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "HDMI",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "Epson EB-L530U",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "aufloesung": "3840x2160",
+                    "anschluss": "HDBaseT",
+                    "lichtleistung": "5200 lm"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Optoma UHD35x",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "aufloesung": "1920x1080",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3600 lm"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Sony VPL-PHZ51",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "aufloesung": "1920x1200",
+                    "anschluss": "USB-C",
+                    "lichtleistung": "3000 lm"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Netzwerk-Switches",
+            "datei": "switches.csv",
+            "felder": [
+                "ports",
+                "poe",
+                "speed"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "ports": "8 Ports",
+                    "poe": "Nein",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "ports": "24 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 101",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "48 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 4,
+                    "standort": "Serverraum 01",
+                    "ports": "8 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 101",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "8 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "48 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "8 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "24 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "48 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Cisco Catalyst 9200L",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "48 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "ports": "8 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "10 Gbit\/s"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "24 Ports",
+                    "poe": "Nein",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "ports": "8 Ports",
+                    "poe": "Nein",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "Aruba Instant On 1930",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "ports": "8 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "Netgear GS308E",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "ports": "24 Ports",
+                    "poe": "Ja (370W)",
+                    "speed": "2.5 Gbit\/s"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 101",
+                    "ports": "8 Ports",
+                    "poe": "Ja (740W)",
+                    "speed": "1 Gbit\/s"
+                },
+                {
+                    "id": 42,
+                    "bezeichnung": "UniFi Pro Max 48",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "ports": "48 Ports",
+                    "poe": "Nein",
+                    "speed": "10 Gbit\/s"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Diensthandys",
+            "datei": "smartphones.csv",
+            "felder": [
+                "imei",
+                "speicher",
+                "os"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010037",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010038",
+                    "speicher": "128 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010039",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010040",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010041",
+                    "speicher": "512 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010042",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010043",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010044",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "imei": "00010045",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010046",
+                    "speicher": "128 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010047",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010048",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "imei": "00010049",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010050",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010051",
+                    "speicher": "512 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "imei": "00010052",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010053",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010054",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010055",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010056",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010057",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010058",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010059",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010060",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010061",
+                    "speicher": "128 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010062",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "imei": "00010063",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010064",
+                    "speicher": "512 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "imei": "00010065",
+                    "speicher": "512 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010066",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010067",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "imei": "00010068",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "imei": "00010069",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010070",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010071",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010072",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "imei": "00010073",
+                    "speicher": "512 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "Samsung Galaxy S24",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "imei": "00010074",
+                    "speicher": "256 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010075",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "iPhone 15 Pro",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010076",
+                    "speicher": "512 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "imei": "00010077",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 42,
+                    "bezeichnung": "Fairphone 5",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "imei": "00010078",
+                    "speicher": "128 GB",
+                    "os": "iOS 17"
+                },
+                {
+                    "id": 43,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "imei": "00010079",
+                    "speicher": "128 GB",
+                    "os": "Android 14"
+                },
+                {
+                    "id": 44,
+                    "bezeichnung": "Google Pixel 8a",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "imei": "00010080",
+                    "speicher": "256 GB",
+                    "os": "Android 14"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Tablets",
+            "datei": "tablets.csv",
+            "felder": [
+                "diagonale",
+                "stift",
+                "mobilfunk"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "13 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "13 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "diagonale": "11 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 4,
+                    "standort": "Serverraum 01",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "13 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "11 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "11 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "diagonale": "11 Zoll",
+                    "stift": "Optional",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "Galaxy Tab S9",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "iPad Air 11 M2",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "diagonale": "11 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "Wi-Fi"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "Wacom Cintiq 16",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "diagonale": "13 Zoll",
+                    "stift": "Inklusive",
+                    "mobilfunk": "5G + Wi-Fi"
+                },
+                {
+                    "id": 42,
+                    "bezeichnung": "Surface Pro 9",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "diagonale": "15.6 Zoll",
+                    "stift": "Nein",
+                    "mobilfunk": "5G + Wi-Fi"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Drucker",
+            "datei": "drucker.csv",
+            "felder": [
+                "typ",
+                "farbe",
+                "duplex"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Tinte",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Tinte",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Tinte",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "typ": "Tinte",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "HP LaserJet M404dn",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Ja"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Monochrom",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "typ": "Tinte",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "Kyocera ECOSYS P5026",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Brother MFC-L8690CDW",
+                    "bestand": 0,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Tinte",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Epson EcoTank ET-4850",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Laser",
+                    "farbe": "Farbe",
+                    "duplex": "Nein"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Dockingstationen",
+            "datei": "docks.csv",
+            "felder": [
+                "host",
+                "leistung",
+                "video"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 3,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Süd Keller",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 4,
+                    "standort": "Serverraum 01",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "130 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Süd Keller",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "Thunderbolt 4",
+                    "leistung": "130 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 0,
+                    "standort": "Serverraum 01",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "130 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 101",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "CalDigit TS4",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 3,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "USB-C",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "host": "USB-C",
+                    "leistung": "130 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "Dell WD19TBS",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "65 W",
+                    "video": "2x DP + HDMI"
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "ThinkPad USB-C Dock",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "host": "USB-C",
+                    "leistung": "90 W",
+                    "video": "2x HDMI"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "HP USB-C Dock G5",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "host": "Thunderbolt 4",
+                    "leistung": "90 W",
+                    "video": "2x DP + HDMI"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Audiotechnik",
+            "datei": "audio.csv",
+            "felder": [
+                "typ",
+                "verbindung",
+                "akku"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 2,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 4,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Mikrofon",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Mikrofon",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 6,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Freisprecher",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Videobar",
+                    "verbindung": "PoE",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 7,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Videobar",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 5,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 6,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Mikrofon",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "typ": "Videobar",
+                    "verbindung": "PoE",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Freisprecher",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "typ": "Videobar",
+                    "verbindung": "PoE",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "typ": "Freisprecher",
+                    "verbindung": "PoE",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 3,
+                    "standort": "Serverraum 01",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 2,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "typ": "Mikrofon",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Freisprecher",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Mikrofon",
+                    "verbindung": "PoE",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "Rode Wireless PRO",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 101",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 1,
+                    "standort": "Empfang \/ Infotheke",
+                    "typ": "Videobar",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "32 Std."
+                },
+                {
+                    "id": 39,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "typ": "Mikrofon",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 40,
+                    "bezeichnung": "Sennheiser Ceiling 2",
+                    "bestand": 1,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Freisprecher",
+                    "verbindung": "Bluetooth\/USB",
+                    "akku": "Netzbetrieb"
+                },
+                {
+                    "id": 41,
+                    "bezeichnung": "Jabra Speak2 75",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "typ": "Videobar",
+                    "verbindung": "Funk",
+                    "akku": "7 Std."
+                },
+                {
+                    "id": 42,
+                    "bezeichnung": "Logitech Rally Bar",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Süd Keller",
+                    "typ": "Mikrofon",
+                    "verbindung": "Funk",
+                    "akku": "7 Std."
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "name": "USV-Anlagen",
+            "datei": "usv.csv",
+            "felder": [
+                "leistung",
+                "bauform",
+                "anschluss"
+            ],
+            "geraete": [
+                {
+                    "id": 1,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 2,
+                    "standort": "Serverraum 01",
+                    "leistung": "700 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 2,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 3,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 4,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 5,
+                    "bezeichnung": "APC Back-UPS 700G",
+                    "bestand": 7,
+                    "standort": "Serverraum 01",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 6,
+                    "bezeichnung": "APC Back-UPS 700G",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 7,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "700 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 8,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 8,
+                    "standort": "Empfang \/ Infotheke",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 9,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 10,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 4,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 11,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 2,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 12,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 13,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 14,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 15,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 5,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 16,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 17,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 8,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 18,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 19,
+                    "bezeichnung": "APC Back-UPS 700G",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 20,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 21,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 1,
+                    "standort": "Hauptgebäude Raum 101",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 22,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 23,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 8,
+                    "standort": "Serverraum 01",
+                    "leistung": "700 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 24,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 8,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "700 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 25,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 204 (IT)",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 26,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 6,
+                    "standort": "Serverraum 01",
+                    "leistung": "700 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 27,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 0,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 28,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 4,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "700 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 29,
+                    "bezeichnung": "APC Back-UPS 700G",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 30,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 31,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 6,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 32,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 0,
+                    "standort": "Hauptgebäude Raum 101",
+                    "leistung": "2200 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 33,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 5,
+                    "standort": "Serverraum 01",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 34,
+                    "bezeichnung": "APC Smart-UPS 1500VA",
+                    "bestand": 3,
+                    "standort": "Nebengebäude Süd Keller",
+                    "leistung": "1500 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "IEC Kaltgeräte"
+                },
+                {
+                    "id": 35,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 1,
+                    "standort": "Serverraum 01",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 36,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 7,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "2200 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 37,
+                    "bezeichnung": "CyberPower CP1500",
+                    "bestand": 5,
+                    "standort": "Nebengebäude Nord Seminar A",
+                    "leistung": "1500 VA",
+                    "bauform": "19-Zoll Rack",
+                    "anschluss": "Schuko"
+                },
+                {
+                    "id": 38,
+                    "bezeichnung": "Eaton 5PX 2200i",
+                    "bestand": 7,
+                    "standort": "Empfang \/ Infotheke",
+                    "leistung": "1500 VA",
+                    "bauform": "Tower",
+                    "anschluss": "Schuko"
+                }
+            ]
+        }
+    ]
+}

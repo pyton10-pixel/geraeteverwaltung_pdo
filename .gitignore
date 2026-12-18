@@ -1,0 +1,3 @@
+# Datenbankdatei wird beim ersten Start automatisch angelegt
+# und mit "php import_json.php" befüllt – darum nicht hochladen.
+*.sqlite

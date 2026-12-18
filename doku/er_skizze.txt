@@ -1,0 +1,57 @@
+========================================================================
+ ER-SKIZZE (Entwurf auf Papier)  -  Geraeteverwaltung PDO / SQLite
+ Erst das Datenmodell, dann der Code.
+========================================================================
+
+
+  +---------------------+            +---------------------------+            +----------------------+
+  |      gruppen        |            |         geraete           |            |      standorte       |
+  +---------------------+            +---------------------------+            +----------------------+
+  | gruppe_id   (PK)    |----+       | geraet_id        (PK)     |       +----| standort_id   (PK)   |
+  | name        UNIQUE  |    |       | gruppe_id        (FK)     |       |    | bezeichnung  UNIQUE  |
+  +---------------------+    +------<| standort_id      (FK)     |>------+    +----------------------+
+                             1 : n   | bezeichnung    NOT NULL   |  n : 1
+                                     | bestand   CHECK (>= 0)    |
+                                     +---------------------------+
+
+
+ BEZIEHUNGEN (Kardinalitaeten)
+ -----------------------------
+ - Eine  gruppe    hat viele geraete   (1:n)   -> jedes Geraet gehoert zu genau 1 Gruppe
+ - Ein   standort  hat viele geraete   (1:n)   -> jedes Geraet steht an genau 1 Standort
+ - Beide Fremdschluessel:  ON DELETE RESTRICT
+   (eine Gruppe/ein Standort mit Geraeten kann NICHT geloescht werden)
+
+
+ SCHLUESSEL
+ ----------
+ PK = Primaerschluessel (macht die Zeile eindeutig)
+ FK = Fremdschluessel   (zeigt auf den PK einer anderen Tabelle)
+
+
+ WARUM DREI TABELLEN? (Normalisierung bis 3. Normalform)
+ -------------------------------------------------------
+ - Standort und Gruppe wiederholen sich in den Daten sehr oft
+   -> als Text im Geraet waeren das viele Dubletten + Tippfehler-Gefahr
+   -> darum eigene Tabellen, im Geraet nur die id (gruppe_id, standort_id)
+ - 1NF: jedes Feld atomar (keine Liste in einer Zelle)
+ - 2NF: einspaltiger PK, alle Felder haengen voll vom PK ab
+ - 3NF: Name steht nur einmal in seiner Tabelle (keine transitive Abhaengigkeit)
+
+
+ CONSTRAINTS (Regeln in der Datenbank, nicht nur im Programm)
+ ------------------------------------------------------------
+ - NOT NULL        Pflichtfelder
+ - UNIQUE          gruppen.name, standorte.bezeichnung (kein doppelter Name)
+ - CHECK (>= 0)    bestand darf nicht negativ sein
+ - FOREIGN KEY     gueltige Beziehung + ON DELETE RESTRICT
+ - PRAGMA foreign_keys = ON   (in SQLite noetig, sonst wird FK nicht geprueft)
+
+
+ BEWUSSTE ENTSCHEIDUNG
+ ---------------------
+ - Variable Zusatzfelder (seriennummer, ram, ...) sind je Gruppe verschieden.
+   Die normalisierte Loesung dafuer (Tabellen gruppen_felder + geraete_werte,
+   EAV-Modell) ist das optionale Wahlteil (***) und als naechster Schritt
+   vorbereitet. Fuer den Pflichtteil bewusst weggelassen, damit das Modell
+   einfach und erklaerbar bleibt.
